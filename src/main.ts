@@ -50,6 +50,14 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       📍 Lokasi Outlet
     </a>
 
+    <a
+      href="https://maps.app.goo.gl/9UNr9GMyByR4GVFf6"
+      target="_blank"
+      class="link-btn"
+    >
+      ⭐ Review di Google Maps
+    </a>
+
   </div>
 
 
