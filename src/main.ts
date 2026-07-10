@@ -12,8 +12,8 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   />
 
   <div class="promo">
-    🔥 DISKON 50% SEMUA VARIAN
-    <span>10 - 15 Juni 2026</span>
+    REVIEW GOOGLE MAPS GET DISKON 10%
+    <span>11 - 13 Juli 2026</span>
   </div>
 
   <div class="links">
@@ -32,6 +32,22 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       class="link-btn shopefood"
     >
       🛵 Order via ShopeeFood
+    </a>
+
+    <a
+      href="https://gofood.link/a/TLyYtib"
+      target="_blank"
+      class="link-btn gofood"
+    >
+      🛵 Order via GoFood
+    </a>
+
+    <a
+      href="https://r.grab.com/o/YBNzMv2i"
+      target="_blank"
+      class="link-btn grabfood"
+    >
+      🛵 Order via GrabFood
     </a>
 
     <a

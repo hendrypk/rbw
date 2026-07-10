@@ -538,3 +538,23 @@ footer {
       0 4px 10px rgba(0,0,0,.15)
     );
 }
+
+.gofood {
+  background: #e53935;
+  color: #fff;
+}
+
+.grabfood {
+  background: #00b14f;
+  color: #fff;
+}
+
+.shopefood {
+  background: #ee4d2d;
+  color: #fff;
+}
+
+.whatsapp {
+  background: #25d366;
+  color: #fff;
+}
